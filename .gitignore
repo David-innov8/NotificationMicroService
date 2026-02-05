@@ -1,0 +1,26 @@
+## JetBrains Rider / IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+
+## macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+## .NET Build & Output (Crucial)
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+
+## User-specific and temp files
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.rootdir
